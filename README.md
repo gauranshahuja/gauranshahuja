@@ -70,7 +70,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [mozilla/addons-frontend #14645](https://github.com/mozilla/addons-frontend/pull/14645) Let the header search box use the free space from 500px up
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
-- [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV · <sub>approved</sub>
+- [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV
 - [sugarlabs/musicblocks-v4 #923](https://github.com/sugarlabs/musicblocks-v4/pull/923) #811 | feat(masonry): add cleanWorkspace to the workspace store
 - [firebase/firebase-tools #11083](https://github.com/firebase/firebase-tools/pull/11083) fix(emulator): stop repeating network access warnings for a URL already reported
 - [aws/aws-cdk #38814](https://github.com/aws/aws-cdk/pull/38814) feat(appsync): support adding an auth provider to an Event API after creation
@@ -398,7 +398,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [mozilla/addons-frontend #14645](https://github.com/mozilla/addons-frontend/pull/14645) Let the header search box use the free space from 500px up
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
-- [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV · <sub>approved</sub>
+- [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV
 - [sugarlabs/musicblocks-v4 #923](https://github.com/sugarlabs/musicblocks-v4/pull/923) #811 | feat(masonry): add cleanWorkspace to the workspace store
 - [firebase/firebase-tools #11083](https://github.com/firebase/firebase-tools/pull/11083) fix(emulator): stop repeating network access warnings for a URL already reported
 - [aws/aws-cdk #38814](https://github.com/aws/aws-cdk/pull/38814) feat(appsync): support adding an auth provider to an Event API after creation
@@ -417,27 +417,41 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,239 contributions in the last 12 months: 266 active days, longest streak 196 days (15 MAY to 26 NOV), busiest day 37 on 23 JUN 2026, 25 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,283 contributions in the last 12 months: 272 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 202 days, busiest day 37 on 23 JUN 2026, 25 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>November 2026 · 26 active days · 73 contributions</summary>
+<summary>December 2026 · 2 active days · 3 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
-| Thu 26 Nov | 5 | no public details |
-| Wed 25 Nov | 5 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+5 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
-| Tue 24 Nov | 1 | no public details |
-| Mon 23 Nov | 3 | **leetcode-s_solutions**: Create README - LeetHub; Time: 9 ms (50.36%), Space: 74.7 MB (22.43%) - LeetHub; Update README - Topic Tags (+1 more)<br>**gauranshahuja**: feat: add a CodePen link to all three looks |
-| Sun 22 Nov | 4 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 62.7 MB (12.88%) - LeetHub; Update README - Topic Tags (+1 more) |
-| Sat 21 Nov | 4 | **leetcode-s_solutions**: Create README - LeetHub; Time: 2 ms (47.02%), Space: 61.5 MB (11.63%) - LeetHub; Update README - Topic Tags (+1 more) |
-| Fri 20 Nov | 1 | no public details |
-| Thu 19 Nov | 8 | **leetcode-s_solutions**: Create README - LeetHub; Time: 32 ms (97.2%), Space: 67.5 MB (10.73%) - LeetHub; Update README - Topic Tags (+4 more)<br>**gauranshahuja**: Update text in README for clarity; Align text to the left in README<br>opened PR internetarchive/openlibrary#14602: Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) |
-| Wed 18 Nov | 1 | no public details |
-| Tue 17 Nov | 5 | **leetcode-s_solutions**: personal-practice: day 013 and 024 took four attempts; day 137 time b…<br>**firebase/firebase-tools**: fix(firestore): do not create a missing database on deploy --dry-run … |
+| Wed 2 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 154: Sliding Puzzle (LeetCode 773) |
+| Tue 1 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 153: Bus Routes (LeetCode 815) |
+
+</details>
+
+<details>
+<summary>November 2026 · 30 active days · 114 contributions</summary>
+
+| Day | Count | What |
+|---|--:|---|
+| Mon 30 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 152: Split Array Largest Sum (LeetCode 410) |
+| Sun 29 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 151: Word Break II (LeetCode 140) |
+| Sat 28 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 150: Minimum Cost to Cut a Stick (LeetCode 1547) |
+| Fri 27 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 149: The Skyline Problem (LeetCode 218) |
+| Thu 26 Nov | 10 | **leetcode-s_solutions**: personal-practice: day 148: Shortest Path Visiting All Nodes (LeetCod… |
+| Wed 25 Nov | 10 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+6 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
+| Tue 24 Nov | 2 | **leetcode-s_solutions**: personal-practice: day 146: Reverse Pairs (LeetCode 493) |
+| Mon 23 Nov | 8 | **leetcode-s_solutions**: Create README - LeetHub; Time: 9 ms (50.36%), Space: 74.7 MB (22.43%) - LeetHub; Update README - Topic Tags (+2 more)<br>**gauranshahuja**: feat: add a CodePen link to all three looks |
+| Sun 22 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 62.7 MB (12.88%) - LeetHub; Update README - Topic Tags (+2 more) |
+| Sat 21 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 2 ms (47.02%), Space: 61.5 MB (11.63%) - LeetHub; Update README - Topic Tags (+2 more) |
+| Fri 20 Nov | 4 | **leetcode-s_solutions**: Time: 32 ms (97.2%), Space: 67.5 MB (10.73%) - LeetHub; Update README - Topic Tags; personal-practice: day 142: Swim in Rising Water (LeetCode 778) |
+| Thu 19 Nov | 11 | **leetcode-s_solutions**: Time: 32 ms (97.2%), Space: 67.5 MB (10.73%) - LeetHub; Update README - Topic Tags; personal-practice: day 141: Sliding Window Median (LeetCode 480)<br>**gauranshahuja**: Update text in README for clarity; Align text to the left in README<br>opened PR internetarchive/openlibrary#14602: Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) |
+| Wed 18 Nov | 5 | **leetcode-s_solutions**: Create README - LeetHub; Time: 32 ms (97.2%), Space: 67.5 MB (10.73%) - LeetHub; Update README - Topic Tags (+1 more) |
+| Tue 17 Nov | 6 | **leetcode-s_solutions**: personal-practice: day 013 and 024 took four attempts; day 137 time b…; personal-practice: day 139, Count of Range Sum (LeetCode 327)<br>**firebase/firebase-tools**: fix(firestore): do not create a missing database on deploy --dry-run … |
 | Mon 16 Nov | 14 | **leetcode-s_solutions**: day 138: Count of Smaller Numbers After Self (Hard); add month-05-november-hard-1 notes; add REVISIT.md (+6 more)<br>**gauranshahuja**: feat: split-flap profile board, with a switch to the classic profile; feat: MOTION look, a third switchable profile version; feat(motion): date the best streak and add a current-streak counter (+3 more)<br>**aws/aws-cdk**: feat(ec2): support IPAM CIDR allocation for Subnet (#38810)<br>opened issue aws/aws-cdk#39750: (aws-ec2): Support IPv6 IPAM allocation in L2 Subnet construct<br>opened PR aws/aws-cdk#39752: feat(ec2): support IPv6 IPAM allocation for Subnet |
 | Sun 15 Nov | 1 | **leetcode-s_solutions**: day 137: Burst Balloons (Hard) |
 | Sat 14 Nov | 1 | **leetcode-s_solutions**: day 136: Candy (Hard) |
