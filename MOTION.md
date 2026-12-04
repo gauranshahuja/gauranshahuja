@@ -87,7 +87,7 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,283 contributions in the last 12 months: 272 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 202 days, busiest day 37 on 23 JUN 2026, 25 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,283 contributions in the last 12 months: 272 active days, longest streak 202 days (15 MAY to 2 DEC), busiest day 37 on 23 JUN 2026, 25 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
