@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 15 pull requests merged upstream across 6 open-source organisations, 8 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <!-- board:summary:start -->
-**15 pull requests merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks and Eclipse SW360.
+**16 pull requests merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360 and addons-frontend.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -24,10 +24,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 15 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 15 merged pull requests</b>, with links · 8 more in review</summary>
+<summary><b>All 16 merged pull requests</b>, with links · 7 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 7 merged
@@ -51,6 +51,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [#906](https://github.com/sugarlabs/musicblocks-v4/pull/906) #811 | feat(masonry): measure a tower's laid-out extent · <sub>29 Sep 2026</sub>
 - [#821](https://github.com/sugarlabs/musicblocks-v4/pull/821) #807 | feat(masonry): pan the canvas by dragging the background · <sub>12 Sep 2026</sub>
 
+**mozilla/addons-frontend** — 1 merged
+
+- [#14645](https://github.com/mozilla/addons-frontend/pull/14645) Let the header search box use the free space from 500px up · <sub>9 Dec 2026</sub>
+
 **AWS CDK · Amazon Web Services** — 1 merged
 
 - [#38810](https://github.com/aws/aws-cdk/pull/38810) feat(ec2): support IPAM CIDR allocation for Subnet · <sub>16 Nov 2026</sub>
@@ -65,7 +69,6 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
-- [mozilla/addons-frontend #14645](https://github.com/mozilla/addons-frontend/pull/14645) Let the header search box use the free space from 500px up
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
 - [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV
