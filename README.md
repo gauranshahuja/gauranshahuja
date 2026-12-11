@@ -5,7 +5,7 @@
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 8 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -26,10 +26,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 16 merged pull requests</b>, with links · 7 more in review</summary>
+<summary><b>All 16 merged pull requests</b>, with links · 8 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 7 merged
@@ -71,6 +71,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
 - [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV
@@ -308,7 +309,7 @@ Sharpening problem-solving daily — my solutions in C / C++ / Python, organized
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14645](https://github.com/mozilla/addons-frontend/pull/14645) in [mozilla/addons-frontend](https://github.com/mozilla/addons-frontend)
+1. 💪 Opened PR [#6305](https://github.com/mozilla/addons-linter/pull/6305) in [mozilla/addons-linter](https://github.com/mozilla/addons-linter)
 <!--END_SECTION:activity-->
 
 ---
@@ -336,7 +337,7 @@ I’m open to **full-stack / software engineering opportunities**. Building thin
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 16 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 16 pull requests merged upstream across 7 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 16 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 16 pull requests merged upstream across 7 open-source organisations, 8 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -357,10 +358,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Merged upstream
 
 <!-- board:log:start -->
-<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 16 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 16 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 16 merged pull requests</b>, with links · 7 more in review</summary>
+<summary><b>All 16 merged pull requests</b>, with links · 8 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 7 merged
@@ -402,6 +403,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
 - [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV
@@ -423,17 +425,19 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,284 contributions in the last 12 months: 273 active days, longest streak 202 days (15 MAY to 2 DEC), busiest day 37 on 23 JUN 2026, 25 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,286 contributions in the last 12 months: 275 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 3 days, busiest day 37 on 23 JUN 2026, 26 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 3 active days · 4 contributions</summary>
+<summary>December 2026 · 5 active days · 6 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
+| Fri 11 Dec | 1 | no public details |
+| Thu 10 Dec | 1 | opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
 | Wed 9 Dec | 1 | **mozilla/addons-frontend**: Let the header search box use the free space from 500px up (#14645) |
 | Wed 2 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 154: Sliding Puzzle (LeetCode 773) |
 | Tue 1 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 153: Bus Routes (LeetCode 815) |

@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "repo": "mozilla/addons-linter",
+      "number": 6305,
+      "title": "feat: Warn when a locale's placeholder content differs from the default locale",
+      "url": "https://github.com/mozilla/addons-linter/pull/6305",
+      "state": "open",
+      "date": "2026-12-10"
+    },
+    {
       "repo": "mozilla/addons-frontend",
       "number": 14645,
       "title": "Let the header search box use the free space from 500px up",
