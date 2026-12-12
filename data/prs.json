@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "repo": "wagtail/wagtail",
+      "number": 14881,
+      "title": "Clear go_live_at and expire_at once the scheduled action has run",
+      "url": "https://github.com/wagtail/wagtail/pull/14881",
+      "state": "open",
+      "date": "2026-12-12"
+    },
+    {
       "repo": "mozilla/addons-linter",
       "number": 6305,
       "title": "feat: Warn when a locale's placeholder content differs from the default locale",

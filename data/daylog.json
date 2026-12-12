@@ -271,5 +271,6 @@
 "2026-12-01":{"commits":{"gauranshahuja/leetcode-s_solutions":["personal-practice: day 153: Bus Routes (LeetCode 815)"]},"events":[]},
 "2026-12-02":{"commits":{"gauranshahuja/leetcode-s_solutions":["personal-practice: day 154: Sliding Puzzle (LeetCode 773)"]},"events":[]},
 "2026-12-09":{"commits":{"mozilla/addons-frontend":["Let the header search box use the free space from 500px up (#14645)"]},"events":[]},
-"2026-12-10":{"commits":{},"events":["opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale"]}
+"2026-12-10":{"commits":{},"events":["opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale"]},
+"2026-12-12":{"commits":{},"events":["opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run"]}
 }

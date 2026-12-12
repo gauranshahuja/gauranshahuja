@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 8 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 9 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -24,10 +24,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 9 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 16 merged pull requests</b>, with links · 8 more in review</summary>
+<summary><b>All 16 merged pull requests</b>, with links · 9 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 7 merged
@@ -69,6 +69,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [wagtail/wagtail #14881](https://github.com/wagtail/wagtail/pull/14881) Clear go\_live\_at and expire\_at once the scheduled action has run
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
