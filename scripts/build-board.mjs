@@ -552,7 +552,7 @@ function buildHero(stats) {
     body += `<text class="lbl mid" x="${cx}" y="274">${label}</text>`;
   });
 
-  const title = `${cfg.name} — ${cfg.messages[0]}. ${stats.merged} pull requests merged upstream across ${stats.orgs} open-source organisations, ${stats.open} in review.`;
+  const title = `${cfg.name} — ${cfg.messages[0]}. ${stats.merged} contributions merged upstream across ${stats.orgs} open-source organisations, ${stats.open} in review.`;
   return { svg: svg(W, H, title, kit, body), title };
 }
 
@@ -675,7 +675,7 @@ function buildArrivals(prs, stats) {
   body += `<text class="lbl" x="262" y="${fy}">${stats.open} IN REVIEW = OPEN</text>`;
   body += `<text class="lbl end" x="${W - 26}" y="${fy}">REBUILT DAILY FROM THE GITHUB API</text>`;
 
-  const title = `Arrivals board: ${stats.merged} pull requests merged into upstream repositories, ${stats.open} in review.`;
+  const title = `Arrivals board: ${stats.merged} contributions merged into upstream projects, ${stats.open} in review.`;
   return { svg: svg(W, H, title, kit, body), title };
 }
 
@@ -768,7 +768,7 @@ function prListMarkdown(prs, stats) {
   for (const pr of merged) byRepo.set(pr.repo, [...(byRepo.get(pr.repo) ?? []), pr]);
   const groups = [...byRepo.entries()].sort((a, b) => b[1].length - a[1].length || b[1][0].date.localeCompare(a[1][0].date));
 
-  let md = `<details>\n<summary><b>All ${stats.merged} merged pull requests</b>, with links${open.length ? ` · ${open.length} more in review` : ''}</summary>\n<br>\n\n`;
+  let md = `<details>\n<summary><b>All ${stats.merged} merged contributions</b>, with links${open.length ? ` · ${open.length} more in review` : ''}</summary>\n<br>\n\n`;
   for (const [repo, list] of groups) {
     md += `**${repoInfo(repo).heading}** — ${list.length} merged\n\n`;
     for (const pr of list) md += `- [#${pr.number}](${pr.url}) ${mdEscape(pr.title)} · <sub>${proseDate(pr.date)}</sub>\n`;
@@ -825,6 +825,9 @@ if (OFFLINE) {
     }
   }
 }
+// Merged work that lives outside GitHub (Wikimedia Gerrit), listed by hand in board.config.json "external".
+for (const e of cfg.external ?? []) if (!prs.some((p) => p.url === e.url)) prs.push({ ...e, state: 'merged' });
+prs.sort((a, b) => b.date.localeCompare(a.date) || b.number - a.number);
 const merged = prs.filter((p) => p.state === 'merged');
 const stats = {
   merged: merged.length,
@@ -898,7 +901,7 @@ function switchBlock(version) {
   return `<p align="right">${half('motion', 'Motion')} ${half('board', 'Board')} ${half('classic', 'Classic')}</p>`;
 }
 
-const summaryLine = `**${stats.merged} pull requests merged upstream** in ${proseList(named)}.`;
+const summaryLine = `**${stats.merged} contributions merged upstream** in ${proseList(named)}.`;
 const image = (file, alt) => `<p align="center"><img src="assets/${file}" width="100%" alt="${esc(alt)}"></p>`;
 
 // MOTION.md

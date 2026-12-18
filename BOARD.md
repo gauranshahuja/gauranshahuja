@@ -3,18 +3,18 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 17 pull requests merged upstream across 7 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 20 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
-  <a href="https://gauranshportfolio.web.app"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
+  <a href="https://gauranshahuja.github.io"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
   <a href="https://www.linkedin.com/in/gauransh-ahuja-000573261"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
   <a href="https://codepen.io/gauransh3637"><img src="assets/link-codepen.svg" height="40" alt="CodePen"></a>&nbsp;
   <a href="mailto:gauransh3637ahuja@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email"></a>
 </p>
 
 <!-- board:summary:start -->
-**17 pull requests merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360 and addons-frontend.
+**20 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -24,10 +24,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 17 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 20 contributions merged into upstream projects, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 17 merged pull requests</b>, with links · 7 more in review</summary>
+<summary><b>All 20 merged contributions</b>, with links · 7 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -52,9 +52,21 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [#906](https://github.com/sugarlabs/musicblocks-v4/pull/906) #811 | feat(masonry): measure a tower's laid-out extent · <sub>29 Sep 2026</sub>
 - [#821](https://github.com/sugarlabs/musicblocks-v4/pull/821) #807 | feat(masonry): pan the canvas by dragging the background · <sub>12 Sep 2026</sub>
 
-**mozilla/addons-frontend** — 1 merged
+**CheckUser · Wikimedia** — 1 merged
+
+- [#1385733](https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733) GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit) · <sub>16 Dec 2026</sub>
+
+**MediaWiki core · Wikimedia** — 1 merged
+
+- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
+
+**addons-frontend · Mozilla** — 1 merged
 
 - [#14645](https://github.com/mozilla/addons-frontend/pull/14645) Let the header search box use the free space from 500px up · <sub>9 Dec 2026</sub>
+
+**Vector skin · Wikimedia** — 1 merged
+
+- [#1374610](https://gerrit.wikimedia.org/r/c/mediawiki/skins/Vector/+/1374610) Replace mustache-jest with a local Jest transformer (Gerrit) · <sub>4 Dec 2026</sub>
 
 **AWS CDK · Amazon Web Services** — 1 merged
 
@@ -114,6 +126,6 @@ AI           Google Gemini API · OpenAI API · Vosk · OpenCV
 
 ## Contact
 
-Open to software engineering roles. [gauransh3637ahuja@gmail.com](mailto:gauransh3637ahuja@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gauransh-ahuja-000573261) · [Portfolio](https://gauranshportfolio.web.app)
+Open to software engineering roles. [gauransh3637ahuja@gmail.com](mailto:gauransh3637ahuja@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gauransh-ahuja-000573261) · [Portfolio](https://gauranshahuja.github.io)
 
 <sub>The boards on this page are SVG and CSS, no JavaScript. <a href="scripts/build-board.mjs">One script</a> rebuilds them from the GitHub API and <a href=".github/workflows/profile.yml">a workflow</a> runs it daily.</sub>

@@ -13,25 +13,128 @@
     "role": "SOFTWARE DEVELOPER",
     "status": "OPEN TO SOFTWARE ROLES",
     "slides": [
-      ["I BUILD", "SOFTWARE", "THAT SHIPS"],
-      ["{merged} PRS", "MERGED", "UPSTREAM"],
-      ["OPEN TO", "SOFTWARE", "ROLES"]
+      [
+        "I BUILD",
+        "SOFTWARE",
+        "THAT SHIPS"
+      ],
+      [
+        "{merged} PRS",
+        "MERGED",
+        "UPSTREAM"
+      ],
+      [
+        "OPEN TO",
+        "SOFTWARE",
+        "ROLES"
+      ]
     ]
   },
   "links": [
-    { "id": "portfolio", "label": "PORTFOLIO" },
-    { "id": "linkedin", "label": "LINKEDIN" },
-    { "id": "codepen", "label": "CODEPEN" },
-    { "id": "email", "label": "EMAIL" }
+    {
+      "id": "portfolio",
+      "label": "PORTFOLIO"
+    },
+    {
+      "id": "linkedin",
+      "label": "LINKEDIN"
+    },
+    {
+      "id": "codepen",
+      "label": "CODEPEN"
+    },
+    {
+      "id": "email",
+      "label": "EMAIL"
+    }
   ],
-  "exclude": ["KeshavMothwal/am-azon"],
+  "exclude": [
+    "KeshavMothwal/am-azon"
+  ],
   "repos": {
-    "firebase/firebase-tools": { "board": "FIREBASE CLI", "prose": "Google's Firebase CLI", "heading": "Firebase CLI · Google" },
-    "aws/aws-cdk": { "board": "AWS CDK", "prose": "AWS CDK", "heading": "AWS CDK · Amazon Web Services" },
-    "internetarchive/openlibrary": { "board": "OPEN LIBRARY", "prose": "Internet Archive's Open Library", "heading": "Open Library · Internet Archive" },
-    "sugarlabs/musicblocks-v4": { "board": "MUSIC BLOCKS V4", "prose": "Sugar Labs' Music Blocks", "heading": "Music Blocks v4 · Sugar Labs" },
-    "kubeflow/notebooks": { "board": "KUBEFLOW NOTEBOOKS", "prose": "Kubeflow Notebooks", "heading": "Kubeflow Notebooks" },
-    "eclipse-sw360/sw360-frontend": { "board": "ECLIPSE SW360", "prose": "Eclipse SW360", "heading": "SW360 frontend · Eclipse Foundation" },
-    "meta/docusaurus": { "board": "DOCUSAURUS", "prose": "Docusaurus", "heading": "Docusaurus · Meta" }
-  }
+    "firebase/firebase-tools": {
+      "board": "FIREBASE CLI",
+      "prose": "Google's Firebase CLI",
+      "heading": "Firebase CLI · Google"
+    },
+    "aws/aws-cdk": {
+      "board": "AWS CDK",
+      "prose": "AWS CDK",
+      "heading": "AWS CDK · Amazon Web Services"
+    },
+    "internetarchive/openlibrary": {
+      "board": "OPEN LIBRARY",
+      "prose": "Internet Archive's Open Library",
+      "heading": "Open Library · Internet Archive"
+    },
+    "sugarlabs/musicblocks-v4": {
+      "board": "MUSIC BLOCKS V4",
+      "prose": "Sugar Labs' Music Blocks",
+      "heading": "Music Blocks v4 · Sugar Labs"
+    },
+    "kubeflow/notebooks": {
+      "board": "KUBEFLOW NOTEBOOKS",
+      "prose": "Kubeflow Notebooks",
+      "heading": "Kubeflow Notebooks"
+    },
+    "eclipse-sw360/sw360-frontend": {
+      "board": "ECLIPSE SW360",
+      "prose": "Eclipse SW360",
+      "heading": "SW360 frontend · Eclipse Foundation"
+    },
+    "meta/docusaurus": {
+      "board": "DOCUSAURUS",
+      "prose": "Docusaurus",
+      "heading": "Docusaurus · Meta"
+    },
+    "mediawiki/core": {
+      "board": "MEDIAWIKI CORE",
+      "prose": "Wikimedia's MediaWiki",
+      "heading": "MediaWiki core · Wikimedia"
+    },
+    "mediawiki/checkuser": {
+      "board": "MW CHECKUSER",
+      "prose": "MediaWiki CheckUser",
+      "heading": "CheckUser · Wikimedia"
+    },
+    "mediawiki/vector": {
+      "board": "MW VECTOR SKIN",
+      "prose": "MediaWiki Vector skin",
+      "heading": "Vector skin · Wikimedia"
+    },
+    "mozilla/addons-frontend": {
+      "board": "ADDONS.MOZILLA.ORG",
+      "prose": "Mozilla's addons.mozilla.org",
+      "heading": "addons-frontend · Mozilla"
+    },
+    "mozilla/addons-linter": {
+      "board": "ADDONS LINTER",
+      "prose": "Mozilla's addons-linter",
+      "heading": "addons-linter · Mozilla"
+    }
+  },
+  "external": [
+    {
+      "repo": "mediawiki/core",
+      "number": 1385728,
+      "title": "ListUsers/ActiveUsers: Show \"(partially blocked)\" for partial blocks (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "mediawiki/checkuser",
+      "number": 1385733,
+      "title": "GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733",
+      "date": "2026-12-16"
+    },
+    {
+      "repo": "mediawiki/vector",
+      "number": 1374610,
+      "title": "Replace mustache-jest with a local Jest transformer (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/skins/Vector/+/1374610",
+      "date": "2026-12-04"
+    }
+  ],
+  "_external": "Merged work outside GitHub (Wikimedia Gerrit). Add new merged Gerrit changes here by hand; they count toward the totals."
 }

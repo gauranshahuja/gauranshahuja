@@ -9,6 +9,22 @@
       "date": "2026-12-17"
     },
     {
+      "repo": "mediawiki/checkuser",
+      "number": 1385733,
+      "title": "GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733",
+      "date": "2026-12-16",
+      "state": "merged"
+    },
+    {
+      "repo": "mediawiki/core",
+      "number": 1385728,
+      "title": "ListUsers/ActiveUsers: Show \"(partially blocked)\" for partial blocks (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728",
+      "date": "2026-12-16",
+      "state": "merged"
+    },
+    {
       "repo": "mozilla/addons-linter",
       "number": 6305,
       "title": "feat: Warn when a locale's placeholder content differs from the default locale",
@@ -23,6 +39,14 @@
       "url": "https://github.com/mozilla/addons-frontend/pull/14645",
       "state": "merged",
       "date": "2026-12-09"
+    },
+    {
+      "repo": "mediawiki/vector",
+      "number": 1374610,
+      "title": "Replace mustache-jest with a local Jest transformer (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/skins/Vector/+/1374610",
+      "date": "2026-12-04",
+      "state": "merged"
     },
     {
       "repo": "internetarchive/openlibrary",
