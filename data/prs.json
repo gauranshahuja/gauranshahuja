@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "repo": "internetarchive/openlibrary",
+      "number": 14367,
+      "title": "Summarize failed Goodreads imports and let patrons download them as CSV",
+      "url": "https://github.com/internetarchive/openlibrary/pull/14367",
+      "state": "merged",
+      "date": "2026-12-17"
+    },
+    {
       "repo": "mozilla/addons-linter",
       "number": 6305,
       "title": "feat: Warn when a locale's placeholder content differs from the default locale",
@@ -47,14 +55,6 @@
       "url": "https://github.com/aws/aws-cdk/pull/38810",
       "state": "merged",
       "date": "2026-11-16"
-    },
-    {
-      "repo": "internetarchive/openlibrary",
-      "number": 14367,
-      "title": "Summarize failed Goodreads imports and let patrons download them as CSV",
-      "url": "https://github.com/internetarchive/openlibrary/pull/14367",
-      "state": "approved",
-      "date": "2026-11-10"
     },
     {
       "repo": "internetarchive/openlibrary",

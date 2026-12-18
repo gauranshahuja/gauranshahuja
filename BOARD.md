@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 16 pull requests merged upstream across 7 open-source organisations, 8 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 17 pull requests merged upstream across 7 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <!-- board:summary:start -->
-**16 pull requests merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360 and addons-frontend.
+**17 pull requests merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360 and addons-frontend.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -24,14 +24,15 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 16 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 17 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 16 merged pull requests</b>, with links · 8 more in review</summary>
+<summary><b>All 17 merged pull requests</b>, with links · 7 more in review</summary>
 <br>
 
-**Open Library · Internet Archive** — 7 merged
+**Open Library · Internet Archive** — 8 merged
 
+- [#14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV · <sub>17 Dec 2026</sub>
 - [#14243](https://github.com/internetarchive/openlibrary/pull/14243) Replace deprecated datetime.utcnow() and utcfromtimestamp() (ruff DTZ003, DTZ004) · <sub>5 Nov 2026</sub>
 - [#13732](https://github.com/internetarchive/openlibrary/pull/13732) Lint patron\_data.sql and import-partial.sql with sqlfluff 4.4.0 · <sub>12 Oct 2026</sub>
 - [#13731](https://github.com/internetarchive/openlibrary/pull/13731) Admin edit history: keep the page after a revert and add a numbered pager · <sub>1 Oct 2026</sub>
@@ -72,7 +73,6 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
-- [internetarchive/openlibrary #14367](https://github.com/internetarchive/openlibrary/pull/14367) Summarize failed Goodreads imports and let patrons download them as CSV · <sub>approved</sub>
 - [sugarlabs/musicblocks-v4 #923](https://github.com/sugarlabs/musicblocks-v4/pull/923) #811 | feat(masonry): add cleanWorkspace to the workspace store
 - [firebase/firebase-tools #11083](https://github.com/firebase/firebase-tools/pull/11083) fix(emulator): stop repeating network access warnings for a URL already reported
 - [aws/aws-cdk #38814](https://github.com/aws/aws-cdk/pull/38814) feat(appsync): support adding an auth provider to an Event API after creation
