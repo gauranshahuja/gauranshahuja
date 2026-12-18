@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://gauranshahuja.github.io"><img src="assets/m-link-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
+  <a href="https://gauranshahuja.github.io/Gauransh-Ahuja-Resume.pdf"><img src="assets/m-link-resume.svg" height="40" alt="Resume"></a>&nbsp;
   <a href="https://www.linkedin.com/in/gauransh-ahuja-000573261"><img src="assets/m-link-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
   <a href="https://codepen.io/gauransh3637"><img src="assets/m-link-codepen.svg" height="40" alt="CodePen"></a>&nbsp;
   <a href="mailto:gauransh3637ahuja@gmail.com"><img src="assets/m-link-email.svg" height="40" alt="Email"></a>
@@ -103,22 +104,22 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,291 contributions in the last 12 months: 278 active days, longest streak 202 days (15 MAY to 2 DEC), busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,294 contributions in the last 12 months: 278 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 3 days, busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 8 active days · 11 contributions</summary>
+<summary>December 2026 · 8 active days · 14 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
+| Sat 19 Dec | 3 | no public details |
 | Fri 18 Dec | 1 | **gauranshahuja**: feat: count merged Wikimedia Gerrit changes and link the new portfoli…<br>**gauranshahuja.github.io**: Resume site: 20 merged contributions (Open Library #14367); Resume PDF: portfolio link now points to this site |
 | Thu 17 Dec | 2 | **internetarchive/openlibrary**: Summarize failed Goodreads imports and let patrons download them as C…<br>**gauranshahuja.github.io**: Resume site: 19 merged open-source contributions, CGPA 8.95, PR demos |
 | Sat 12 Dec | 2 | opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run |
-| Fri 11 Dec | 1 | no public details |
-| Thu 10 Dec | 1 | opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
+| Fri 11 Dec | 2 | no public details |
 | Wed 9 Dec | 1 | **mozilla/addons-frontend**: Let the header search box use the free space from 500px up (#14645) |
 | Wed 2 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 154: Sliding Puzzle (LeetCode 773) |
 | Tue 1 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 153: Bus Routes (LeetCode 815) |
@@ -134,8 +135,8 @@ Selected work:
 | Sun 29 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 151: Word Break II (LeetCode 140) |
 | Sat 28 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 150: Minimum Cost to Cut a Stick (LeetCode 1547) |
 | Fri 27 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 149: The Skyline Problem (LeetCode 218) |
-| Thu 26 Nov | 10 | **leetcode-s_solutions**: personal-practice: day 148: Shortest Path Visiting All Nodes (LeetCod… |
-| Wed 25 Nov | 10 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+6 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
+| Thu 26 Nov | 11 | **leetcode-s_solutions**: personal-practice: day 148: Shortest Path Visiting All Nodes (LeetCod… |
+| Wed 25 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+6 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
 | Tue 24 Nov | 2 | **leetcode-s_solutions**: personal-practice: day 146: Reverse Pairs (LeetCode 493) |
 | Mon 23 Nov | 8 | **leetcode-s_solutions**: Create README - LeetHub; Time: 9 ms (50.36%), Space: 74.7 MB (22.43%) - LeetHub; Update README - Topic Tags (+2 more)<br>**gauranshahuja**: feat: add a CodePen link to all three looks |
 | Sun 22 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 62.7 MB (12.88%) - LeetHub; Update README - Topic Tags (+2 more) |
@@ -225,14 +226,14 @@ Selected work:
 | Tue 15 Sep | 1 | **leetcode-s_solutions**: day 076: LRU Cache (Medium) |
 | Mon 14 Sep | 1 | **leetcode-s_solutions**: day 075: Copy List with Random Pointer (Medium) |
 | Sun 13 Sep | 2 | **leetcode-s_solutions**: day 074: Subsets II (Medium) |
-| Sat 12 Sep | 3 | **leetcode-s_solutions**: day 073: Letter Combinations of a Phone Number (Medium)<br>**internetarchive/openlibrary**: Convert LazyCarousel partial to Jinja (#13590)<br>opened PR firebase/firebase-tools#11083: fix(emulator): stop repeating network access warnings for a URL already reported |
-| Fri 11 Sep | 5 | **leetcode-s_solutions**: day 072: Combination Sum (Medium)<br>**internetarchive/openlibrary**: Convert BookPageLists partial to Jinja (#13576)<br>opened PR aws/aws-cdk#38810: feat(ec2): support IPAM CIDR allocation for Subnet<br>opened PR sugarlabs/musicblocks-v4#834: #811 \| feat(masonry): clean the workspace into a column of towers<br>opened PR aws/aws-cdk#38814: feat(appsync): support adding an auth provider to an Event API after creation |
-| Thu 10 Sep | 2 | **leetcode-s_solutions**: day 071: Word Search (Medium)<br>opened PR meta/docusaurus#12431: feat(core): resolve Markdown file links across plugins (AI-assisted) |
-| Wed 9 Sep | 6 | **leetcode-s_solutions**: day 070: Search a 2D Matrix II (Medium)<br>opened PR internetarchive/openlibrary#13590: Convert LazyCarousel partial to Jinja |
+| Sat 12 Sep | 4 | **leetcode-s_solutions**: day 073: Letter Combinations of a Phone Number (Medium)<br>**internetarchive/openlibrary**: Convert LazyCarousel partial to Jinja (#13590)<br>opened PR firebase/firebase-tools#11083: fix(emulator): stop repeating network access warnings for a URL already reported |
+| Fri 11 Sep | 4 | **leetcode-s_solutions**: day 072: Combination Sum (Medium)<br>**internetarchive/openlibrary**: Convert BookPageLists partial to Jinja (#13576)<br>opened PR aws/aws-cdk#38810: feat(ec2): support IPAM CIDR allocation for Subnet<br>opened PR sugarlabs/musicblocks-v4#834: #811 \| feat(masonry): clean the workspace into a column of towers<br>opened PR aws/aws-cdk#38814: feat(appsync): support adding an auth provider to an Event API after creation |
+| Thu 10 Sep | 3 | **leetcode-s_solutions**: day 071: Word Search (Medium)<br>opened PR meta/docusaurus#12431: feat(core): resolve Markdown file links across plugins (AI-assisted) |
+| Wed 9 Sep | 5 | **leetcode-s_solutions**: day 070: Search a 2D Matrix II (Medium)<br>opened PR internetarchive/openlibrary#13590: Convert LazyCarousel partial to Jinja |
 | Tue 8 Sep | 5 | **leetcode-s_solutions**: day 069: Capacity To Ship Packages Within D Days (Medium)<br>**internetarchive/openlibrary**: Convert SearchFacets partial to Jinja (#13577)<br>**sugarlabs/musicblocks-v4**: #807 \| feat(masonry): add a workspace viewport store; #807 \| feat(masonry): pan the canvas by dragging the background; #807 \| fix(masonry): take the viewport offset out of palette drops<br>opened PR sugarlabs/musicblocks-v4#821: #807 \| feat(masonry): pan the canvas by dragging the background |
 | Mon 7 Sep | 1 | **leetcode-s_solutions**: day 068: Koko Eating Bananas (Medium) |
-| Sun 6 Sep | 6 | **leetcode-s_solutions**: day 067: Kth Largest Element in an Array (Medium)<br>**internetarchive/openlibrary**: Convert MyBooksDropperLists partial to Jinja (#13563)<br>opened PR internetarchive/openlibrary#13576: Convert BookPageLists partial to Jinja<br>opened PR internetarchive/openlibrary#13577: Convert SearchFacets partial to Jinja |
-| Sat 5 Sep | 3 | **leetcode-s_solutions**: day 066: Find All Anagrams in a String (Medium)<br>opened PR internetarchive/openlibrary#13563: Convert MyBooksDropperLists partial to Jinja<br>opened PR firebase/firebase-tools#11042: fix(emulator): warn instead of crashing when the Firestore rules watcher fails |
+| Sun 6 Sep | 8 | **leetcode-s_solutions**: day 067: Kth Largest Element in an Array (Medium)<br>**internetarchive/openlibrary**: Convert MyBooksDropperLists partial to Jinja (#13563)<br>opened PR internetarchive/openlibrary#13576: Convert BookPageLists partial to Jinja<br>opened PR internetarchive/openlibrary#13577: Convert SearchFacets partial to Jinja |
+| Sat 5 Sep | 1 | **leetcode-s_solutions**: day 066: Find All Anagrams in a String (Medium)<br>opened PR internetarchive/openlibrary#13563: Convert MyBooksDropperLists partial to Jinja<br>opened PR firebase/firebase-tools#11042: fix(emulator): warn instead of crashing when the Firestore rules watcher fails |
 | Fri 4 Sep | 2 | **leetcode-s_solutions**: day 065: Max Consecutive Ones III (Medium) |
 | Thu 3 Sep | 1 | **leetcode-s_solutions**: docs: fix 104 broken topic links, add honest counts and MIT LICENSE; day 064: Permutation in String (Medium) |
 | Wed 2 Sep | 7 | **project-management-tool**: chore: track .env.example templates instead of .env files; docs: add MIT license; test: add auth, invite, RBAC and tenancy integration suite (45 tests) (+3 more)<br>**leetcode-s_solutions**: day 063: Longest Repeating Character Replacement (Medium) |
@@ -332,8 +333,8 @@ Selected work:
 | Wed 24 Jun | 12 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 22.6 MB (80.25%) - LeetHub; Update README - Topic Tags (+11 more) |
 | Tue 23 Jun | 37 | **project-management-tool**: chore: adopt env-based Firebase config and updated README; feat: contacts directory, recurring tasks, product supplier link<br>**leetcode-s_solutions**: Create README - LeetHub; Time: 815 ms (45.37%), Space: 647.5 MB (15.74%) - LeetHub; Update README - Topic Tags (+21 more)<br>**gauranshahuja**: Cache-bust streak widget to show current 40-day streak; Update Live Demo link in README.md |
 | Mon 22 Jun | 22 | **project-management-tool**: feat: task subtasks/checklist and purchase orders; feat: home dashboard summary endpoint<br>**leetcode-s_solutions**: Create README - LeetHub; Time: 157 ms (75%), Space: 32.3 MB (50%) - LeetHub; Update README - Topic Tags (+15 more)<br>**gauranshahuja**: Add auto-updating recent activity section; Fix activity workflow: pass GITHUB_TOKEN via env; Fix activity workflow: add checkout step (+1 more) |
-| Sun 21 Jun | 29 | **project-management-tool**: feat: email notifications (invite, task assign, leave review); feat: reports module with CSV export<br>**leetcode-s_solutions**: Add polished header with live LeetCode stats card<br>**gauranshahuja**: Add live LeetCode stats card to profile; Update featured projects: add StockFlow, rename Catalog Engine to Sho…; Add ScraperPro + LeetCode cards to featured projects (+1 more) |
-| Sat 20 Jun | 9 | **project-management-tool**: perf: split frontend bundles and harden notifications<br>**gauranshahuja**: Add profile README<br>**jarvis**: Initial commit: JARVIS offline voice assistant (English + Hindi); Polish README: professional hero, feature highlights, badges & archit… |
+| Sun 21 Jun | 33 | **project-management-tool**: feat: email notifications (invite, task assign, leave review); feat: reports module with CSV export<br>**leetcode-s_solutions**: Add polished header with live LeetCode stats card<br>**gauranshahuja**: Add live LeetCode stats card to profile; Update featured projects: add StockFlow, rename Catalog Engine to Sho…; Add ScraperPro + LeetCode cards to featured projects (+1 more) |
+| Sat 20 Jun | 5 | **project-management-tool**: perf: split frontend bundles and harden notifications<br>**gauranshahuja**: Add profile README<br>**jarvis**: Initial commit: JARVIS offline voice assistant (English + Hindi); Polish README: professional hero, feature highlights, badges & archit… |
 | Fri 19 Jun | 27 | **project-management-tool**: feat: inventory orders + transfers, HR frontend, realtime client; feat: personal notifications with realtime delivery; feat: add notifications and inventory frontend (+2 more) |
 | Thu 18 Jun | 9 | **project-management-tool**: feat: inventory module phase 1 (warehouses, products, batch stock, FEFO); feat: frontend polish across pages |
 | Wed 17 Jun | 24 | **project-management-tool**: feat: realtime layer (Socket.io presence + live activity events); feat: team chat backend (encrypted messages + realtime); chore: ignore temp _order-hub-import folder |

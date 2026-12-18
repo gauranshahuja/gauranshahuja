@@ -36,6 +36,10 @@
       "label": "PORTFOLIO"
     },
     {
+      "id": "resume",
+      "label": "RESUME"
+    },
+    {
       "id": "linkedin",
       "label": "LINKEDIN"
     },
