@@ -185,7 +185,7 @@ Sharpening problem-solving daily — my solutions in C / C++ / Python, organized
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#14881](https://github.com/wagtail/wagtail/pull/14881) in [wagtail/wagtail](https://github.com/wagtail/wagtail)
+1. 🎉 Merged PR [#14367](https://github.com/internetarchive/openlibrary/pull/14367) in [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary)
 <!--END_SECTION:activity-->
 
 ---
