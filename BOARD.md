@@ -7,8 +7,8 @@
 <!-- board:hero:end -->
 
 <p align="center">
-  <a href="https://gauranshahuja.github.io"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
-  <a href="https://gauranshahuja.github.io/Gauransh-Ahuja-Resume.pdf"><img src="assets/link-resume.svg" height="40" alt="Resume"></a>&nbsp;
+  <a href="https://gauranshportfolio.web.app"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
+  <a href="https://gauranshahuja.github.io"><img src="assets/link-resume.svg" height="40" alt="Live resume"></a>&nbsp;
   <a href="https://www.linkedin.com/in/gauransh-ahuja-000573261"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
   <a href="https://codepen.io/gauransh3637"><img src="assets/link-codepen.svg" height="40" alt="CodePen"></a>&nbsp;
   <a href="mailto:gauransh3637ahuja@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email"></a>
