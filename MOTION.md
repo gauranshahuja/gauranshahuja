@@ -104,17 +104,18 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,291 contributions in the last 12 months: 278 active days, longest streak 202 days (15 MAY to 2 DEC), busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,298 contributions in the last 12 months: 279 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 3 days, busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 8 active days · 11 contributions</summary>
+<summary>December 2026 · 9 active days · 18 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
+| Sat 19 Dec | 7 | no public details |
 | Fri 18 Dec | 1 | **gauranshahuja**: feat: count merged Wikimedia Gerrit changes and link the new portfoli…; feat: add a Resume button that opens the PDF on the portfolio site; fix: Portfolio button goes to the portfolio, Live Resume button to th…<br>**gauranshahuja.github.io**: Resume site: 20 merged contributions (Open Library #14367); Resume PDF: portfolio link now points to this site; Resume PDF: add a link to the hosted latest resume (+1 more) |
 | Thu 17 Dec | 2 | **internetarchive/openlibrary**: Summarize failed Goodreads imports and let patrons download them as C…<br>**gauranshahuja.github.io**: Resume site: 19 merged open-source contributions, CGPA 8.95, PR demos |
 | Sat 12 Dec | 2 | opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run |
