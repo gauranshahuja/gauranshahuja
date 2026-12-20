@@ -104,24 +104,35 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,298 contributions in the last 12 months: 279 active days, longest streak 202 days (15 MAY to 2 DEC), current streak 3 days, busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,321 contributions in the last 12 months: 290 active days, longest streak 220 days (15 MAY to 20 DEC), current streak 220 days, busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 9 active days · 18 contributions</summary>
+<summary>December 2026 · 20 active days · 41 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
-| Sat 19 Dec | 7 | no public details |
-| Fri 18 Dec | 1 | **gauranshahuja**: feat: count merged Wikimedia Gerrit changes and link the new portfoli…; feat: add a Resume button that opens the PDF on the portfolio site; fix: Portfolio button goes to the portfolio, Live Resume button to th…<br>**gauranshahuja.github.io**: Resume site: 20 merged contributions (Open Library #14367); Resume PDF: portfolio link now points to this site; Resume PDF: add a link to the hosted latest resume (+1 more) |
-| Thu 17 Dec | 2 | **internetarchive/openlibrary**: Summarize failed Goodreads imports and let patrons download them as C…<br>**gauranshahuja.github.io**: Resume site: 19 merged open-source contributions, CGPA 8.95, PR demos |
-| Sat 12 Dec | 2 | opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run |
-| Fri 11 Dec | 1 | no public details |
-| Thu 10 Dec | 1 | opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
-| Wed 9 Dec | 1 | **mozilla/addons-frontend**: Let the header search box use the free space from 500px up (#14645) |
+| Sun 20 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 172: Falling Squares (LeetCode 699) |
+| Sat 19 Dec | 9 | **leetcode-s_solutions**: personal-practice: day 171: Stone Game III (LeetCode 1406) |
+| Fri 18 Dec | 3 | **leetcode-s_solutions**: personal-practice: day 170: Freedom Trail (LeetCode 514)<br>**gauranshahuja**: feat: count merged Wikimedia Gerrit changes and link the new portfoli…; feat: add a Resume button that opens the PDF on the portfolio site; fix: Portfolio button goes to the portfolio, Live Resume button to th…<br>**gauranshahuja.github.io**: Resume site: 20 merged contributions (Open Library #14367); Resume PDF: portfolio link now points to this site; Resume PDF: add a link to the hosted latest resume (+1 more) |
+| Thu 17 Dec | 5 | **leetcode-s_solutions**: personal-practice: day 169: Minimum Number of Taps to Open to Water a…<br>**internetarchive/openlibrary**: Summarize failed Goodreads imports and let patrons download them as C…<br>**gauranshahuja.github.io**: Resume site: 19 merged open-source contributions, CGPA 8.95, PR demos |
+| Wed 16 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 168: Number of Submatrices That Sum to Target … |
+| Tue 15 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 167: Making A Large Island (LeetCode 827) |
+| Mon 14 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 166: Russian Doll Envelopes (LeetCode 354) |
+| Sun 13 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 165: Cherry Pickup, re-solve of day 155 (LeetC… |
+| Sat 12 Dec | 3 | **leetcode-s_solutions**: personal-practice: day 164: The Skyline Problem, re-solve of day 149 …<br>opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run |
+| Fri 11 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 163: Critical Connections in a Network, re-sol… |
+| Thu 10 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 162: Minimum Number of Refueling Stops, re-sol…<br>opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
+| Wed 9 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 161: LFU Cache, re-solve of day 134 (LeetCode …<br>**mozilla/addons-frontend**: Let the header search box use the free space from 500px up (#14645) |
+| Tue 8 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 160: Burst Balloons, re-solve of day 137 (Leet… |
+| Mon 7 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 159: Median of Two Sorted Arrays, re-solve of … |
+| Sun 6 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 158: Minimum Cost to Make at Least One Valid P… |
+| Sat 5 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 157: Smallest Range Covering Elements from K L… |
+| Fri 4 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 156: Max Points on a Line (LeetCode 149) |
+| Thu 3 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 155: Cherry Pickup (LeetCode 741) |
 | Wed 2 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 154: Sliding Puzzle (LeetCode 773) |
 | Tue 1 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 153: Bus Routes (LeetCode 815) |
 
