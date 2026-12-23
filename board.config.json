@@ -120,6 +120,13 @@
   "external": [
     {
       "repo": "mediawiki/core",
+      "number": 1392674,
+      "title": "Skin: Only link to Special:Mute when it can be used (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1392674",
+      "date": "2026-12-22"
+    },
+    {
+      "repo": "mediawiki/core",
       "number": 1385728,
       "title": "ListUsers/ActiveUsers: Show \"(partially blocked)\" for partial blocks (Gerrit)",
       "url": "https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728",

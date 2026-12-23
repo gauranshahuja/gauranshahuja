@@ -5,7 +5,7 @@
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 20 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 21 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <!-- board:summary:start -->
-**20 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
+**21 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -27,10 +27,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 20 contributions merged into upstream projects, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 21 contributions merged into upstream projects, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 20 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 21 merged contributions</b>, with links · 7 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -50,6 +50,11 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [#11407](https://github.com/firebase/firebase-tools/pull/11407) fix(emulator): show the listen address next to the Emulator UI and Hub links · <sub>3 Nov 2026</sub>
 - [#11042](https://github.com/firebase/firebase-tools/pull/11042) fix(emulator): warn instead of crashing when the Firestore rules watcher fails · <sub>28 Oct 2026</sub>
 
+**MediaWiki core · Wikimedia** — 2 merged
+
+- [#1392674](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1392674) Skin: Only link to Special:Mute when it can be used (Gerrit) · <sub>22 Dec 2026</sub>
+- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
+
 **Music Blocks v4 · Sugar Labs** — 2 merged
 
 - [#906](https://github.com/sugarlabs/musicblocks-v4/pull/906) #811 | feat(masonry): measure a tower's laid-out extent · <sub>29 Sep 2026</sub>
@@ -58,10 +63,6 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 **CheckUser · Wikimedia** — 1 merged
 
 - [#1385733](https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733) GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit) · <sub>16 Dec 2026</sub>
-
-**MediaWiki core · Wikimedia** — 1 merged
-
-- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
 
 **addons-frontend · Mozilla** — 1 merged
 
@@ -350,7 +351,7 @@ I’m open to **full-stack / software engineering opportunities**. Building thin
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 20 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 20 pull requests merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 21 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 21 pull requests merged upstream across 8 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -362,7 +363,7 @@ I’m open to **full-stack / software engineering opportunities**. Building thin
 </p>
 
 <!-- board:summary:start -->
-**20 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
+**21 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -372,10 +373,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Merged upstream
 
 <!-- board:log:start -->
-<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 20 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 21 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 20 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 21 merged contributions</b>, with links · 7 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -395,6 +396,11 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [#11407](https://github.com/firebase/firebase-tools/pull/11407) fix(emulator): show the listen address next to the Emulator UI and Hub links · <sub>3 Nov 2026</sub>
 - [#11042](https://github.com/firebase/firebase-tools/pull/11042) fix(emulator): warn instead of crashing when the Firestore rules watcher fails · <sub>28 Oct 2026</sub>
 
+**MediaWiki core · Wikimedia** — 2 merged
+
+- [#1392674](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1392674) Skin: Only link to Special:Mute when it can be used (Gerrit) · <sub>22 Dec 2026</sub>
+- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
+
 **Music Blocks v4 · Sugar Labs** — 2 merged
 
 - [#906](https://github.com/sugarlabs/musicblocks-v4/pull/906) #811 | feat(masonry): measure a tower's laid-out extent · <sub>29 Sep 2026</sub>
@@ -403,10 +409,6 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 **CheckUser · Wikimedia** — 1 merged
 
 - [#1385733](https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733) GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit) · <sub>16 Dec 2026</sub>
-
-**MediaWiki core · Wikimedia** — 1 merged
-
-- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
 
 **addons-frontend · Mozilla** — 1 merged
 
@@ -471,8 +473,8 @@ Selected work:
 | Mon 14 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 166: Russian Doll Envelopes (LeetCode 354) |
 | Sun 13 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 165: Cherry Pickup, re-solve of day 155 (LeetC… |
 | Sat 12 Dec | 3 | **leetcode-s_solutions**: personal-practice: day 164: The Skyline Problem, re-solve of day 149 …<br>opened PR wagtail/wagtail#14881: Clear go_live_at and expire_at once the scheduled action has run |
-| Fri 11 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 163: Critical Connections in a Network, re-sol… |
-| Thu 10 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 162: Minimum Number of Refueling Stops, re-sol…<br>opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
+| Fri 11 Dec | 3 | **leetcode-s_solutions**: personal-practice: day 163: Critical Connections in a Network, re-sol… |
+| Thu 10 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 162: Minimum Number of Refueling Stops, re-sol…<br>opened PR mozilla/addons-linter#6305: feat: Warn when a locale's placeholder content differs from the default locale |
 | Wed 9 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 161: LFU Cache, re-solve of day 134 (LeetCode …<br>**mozilla/addons-frontend**: Let the header search box use the free space from 500px up (#14645) |
 | Tue 8 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 160: Burst Balloons, re-solve of day 137 (Leet… |
 | Mon 7 Dec | 1 | **leetcode-s_solutions**: personal-practice: day 159: Median of Two Sorted Arrays, re-solve of … |
@@ -494,8 +496,8 @@ Selected work:
 | Sun 29 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 151: Word Break II (LeetCode 140) |
 | Sat 28 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 150: Minimum Cost to Cut a Stick (LeetCode 1547) |
 | Fri 27 Nov | 1 | **leetcode-s_solutions**: personal-practice: day 149: The Skyline Problem (LeetCode 218) |
-| Thu 26 Nov | 10 | **leetcode-s_solutions**: personal-practice: day 148: Shortest Path Visiting All Nodes (LeetCod… |
-| Wed 25 Nov | 10 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+6 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
+| Thu 26 Nov | 11 | **leetcode-s_solutions**: personal-practice: day 148: Shortest Path Visiting All Nodes (LeetCod… |
+| Wed 25 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 15 ms (94.18%), Space: 67.6 MB (8.22%) - LeetHub; Update README - Topic Tags (+6 more)<br>opened PR mozilla/addons-frontend#14645: Let the header search box use the free space from 500px up |
 | Tue 24 Nov | 2 | **leetcode-s_solutions**: personal-practice: day 146: Reverse Pairs (LeetCode 493) |
 | Mon 23 Nov | 8 | **leetcode-s_solutions**: Create README - LeetHub; Time: 9 ms (50.36%), Space: 74.7 MB (22.43%) - LeetHub; Update README - Topic Tags (+2 more)<br>**gauranshahuja**: feat: add a CodePen link to all three looks |
 | Sun 22 Nov | 9 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 62.7 MB (12.88%) - LeetHub; Update README - Topic Tags (+2 more) |
@@ -585,14 +587,14 @@ Selected work:
 | Tue 15 Sep | 1 | **leetcode-s_solutions**: day 076: LRU Cache (Medium) |
 | Mon 14 Sep | 1 | **leetcode-s_solutions**: day 075: Copy List with Random Pointer (Medium) |
 | Sun 13 Sep | 2 | **leetcode-s_solutions**: day 074: Subsets II (Medium) |
-| Sat 12 Sep | 3 | **leetcode-s_solutions**: day 073: Letter Combinations of a Phone Number (Medium)<br>**internetarchive/openlibrary**: Convert LazyCarousel partial to Jinja (#13590)<br>opened PR firebase/firebase-tools#11083: fix(emulator): stop repeating network access warnings for a URL already reported |
-| Fri 11 Sep | 5 | **leetcode-s_solutions**: day 072: Combination Sum (Medium)<br>**internetarchive/openlibrary**: Convert BookPageLists partial to Jinja (#13576)<br>opened PR aws/aws-cdk#38810: feat(ec2): support IPAM CIDR allocation for Subnet<br>opened PR sugarlabs/musicblocks-v4#834: #811 \| feat(masonry): clean the workspace into a column of towers<br>opened PR aws/aws-cdk#38814: feat(appsync): support adding an auth provider to an Event API after creation |
-| Thu 10 Sep | 2 | **leetcode-s_solutions**: day 071: Word Search (Medium)<br>opened PR meta/docusaurus#12431: feat(core): resolve Markdown file links across plugins (AI-assisted) |
-| Wed 9 Sep | 6 | **leetcode-s_solutions**: day 070: Search a 2D Matrix II (Medium)<br>opened PR internetarchive/openlibrary#13590: Convert LazyCarousel partial to Jinja |
+| Sat 12 Sep | 4 | **leetcode-s_solutions**: day 073: Letter Combinations of a Phone Number (Medium)<br>**internetarchive/openlibrary**: Convert LazyCarousel partial to Jinja (#13590)<br>opened PR firebase/firebase-tools#11083: fix(emulator): stop repeating network access warnings for a URL already reported |
+| Fri 11 Sep | 4 | **leetcode-s_solutions**: day 072: Combination Sum (Medium)<br>**internetarchive/openlibrary**: Convert BookPageLists partial to Jinja (#13576)<br>opened PR aws/aws-cdk#38810: feat(ec2): support IPAM CIDR allocation for Subnet<br>opened PR sugarlabs/musicblocks-v4#834: #811 \| feat(masonry): clean the workspace into a column of towers<br>opened PR aws/aws-cdk#38814: feat(appsync): support adding an auth provider to an Event API after creation |
+| Thu 10 Sep | 3 | **leetcode-s_solutions**: day 071: Word Search (Medium)<br>opened PR meta/docusaurus#12431: feat(core): resolve Markdown file links across plugins (AI-assisted) |
+| Wed 9 Sep | 5 | **leetcode-s_solutions**: day 070: Search a 2D Matrix II (Medium)<br>opened PR internetarchive/openlibrary#13590: Convert LazyCarousel partial to Jinja |
 | Tue 8 Sep | 5 | **leetcode-s_solutions**: day 069: Capacity To Ship Packages Within D Days (Medium)<br>**internetarchive/openlibrary**: Convert SearchFacets partial to Jinja (#13577)<br>**sugarlabs/musicblocks-v4**: #807 \| feat(masonry): add a workspace viewport store; #807 \| feat(masonry): pan the canvas by dragging the background; #807 \| fix(masonry): take the viewport offset out of palette drops<br>opened PR sugarlabs/musicblocks-v4#821: #807 \| feat(masonry): pan the canvas by dragging the background |
 | Mon 7 Sep | 1 | **leetcode-s_solutions**: day 068: Koko Eating Bananas (Medium) |
-| Sun 6 Sep | 6 | **leetcode-s_solutions**: day 067: Kth Largest Element in an Array (Medium)<br>**internetarchive/openlibrary**: Convert MyBooksDropperLists partial to Jinja (#13563)<br>opened PR internetarchive/openlibrary#13576: Convert BookPageLists partial to Jinja<br>opened PR internetarchive/openlibrary#13577: Convert SearchFacets partial to Jinja |
-| Sat 5 Sep | 3 | **leetcode-s_solutions**: day 066: Find All Anagrams in a String (Medium)<br>opened PR internetarchive/openlibrary#13563: Convert MyBooksDropperLists partial to Jinja<br>opened PR firebase/firebase-tools#11042: fix(emulator): warn instead of crashing when the Firestore rules watcher fails |
+| Sun 6 Sep | 8 | **leetcode-s_solutions**: day 067: Kth Largest Element in an Array (Medium)<br>**internetarchive/openlibrary**: Convert MyBooksDropperLists partial to Jinja (#13563)<br>opened PR internetarchive/openlibrary#13576: Convert BookPageLists partial to Jinja<br>opened PR internetarchive/openlibrary#13577: Convert SearchFacets partial to Jinja |
+| Sat 5 Sep | 1 | **leetcode-s_solutions**: day 066: Find All Anagrams in a String (Medium)<br>opened PR internetarchive/openlibrary#13563: Convert MyBooksDropperLists partial to Jinja<br>opened PR firebase/firebase-tools#11042: fix(emulator): warn instead of crashing when the Firestore rules watcher fails |
 | Fri 4 Sep | 2 | **leetcode-s_solutions**: day 065: Max Consecutive Ones III (Medium) |
 | Thu 3 Sep | 1 | **leetcode-s_solutions**: docs: fix 104 broken topic links, add honest counts and MIT LICENSE; day 064: Permutation in String (Medium) |
 | Wed 2 Sep | 7 | **project-management-tool**: chore: track .env.example templates instead of .env files; docs: add MIT license; test: add auth, invite, RBAC and tenancy integration suite (45 tests) (+3 more)<br>**leetcode-s_solutions**: day 063: Longest Repeating Character Replacement (Medium) |
@@ -692,8 +694,8 @@ Selected work:
 | Wed 24 Jun | 12 | **leetcode-s_solutions**: Create README - LeetHub; Time: 0 ms (100%), Space: 22.6 MB (80.25%) - LeetHub; Update README - Topic Tags (+11 more) |
 | Tue 23 Jun | 37 | **project-management-tool**: chore: adopt env-based Firebase config and updated README; feat: contacts directory, recurring tasks, product supplier link<br>**leetcode-s_solutions**: Create README - LeetHub; Time: 815 ms (45.37%), Space: 647.5 MB (15.74%) - LeetHub; Update README - Topic Tags (+21 more)<br>**gauranshahuja**: Cache-bust streak widget to show current 40-day streak; Update Live Demo link in README.md |
 | Mon 22 Jun | 22 | **project-management-tool**: feat: task subtasks/checklist and purchase orders; feat: home dashboard summary endpoint<br>**leetcode-s_solutions**: Create README - LeetHub; Time: 157 ms (75%), Space: 32.3 MB (50%) - LeetHub; Update README - Topic Tags (+15 more)<br>**gauranshahuja**: Add auto-updating recent activity section; Fix activity workflow: pass GITHUB_TOKEN via env; Fix activity workflow: add checkout step (+1 more) |
-| Sun 21 Jun | 29 | **project-management-tool**: feat: email notifications (invite, task assign, leave review); feat: reports module with CSV export<br>**leetcode-s_solutions**: Add polished header with live LeetCode stats card<br>**gauranshahuja**: Add live LeetCode stats card to profile; Update featured projects: add StockFlow, rename Catalog Engine to Sho…; Add ScraperPro + LeetCode cards to featured projects (+1 more) |
-| Sat 20 Jun | 9 | **project-management-tool**: perf: split frontend bundles and harden notifications<br>**gauranshahuja**: Add profile README<br>**jarvis**: Initial commit: JARVIS offline voice assistant (English + Hindi); Polish README: professional hero, feature highlights, badges & archit… |
+| Sun 21 Jun | 33 | **project-management-tool**: feat: email notifications (invite, task assign, leave review); feat: reports module with CSV export<br>**leetcode-s_solutions**: Add polished header with live LeetCode stats card<br>**gauranshahuja**: Add live LeetCode stats card to profile; Update featured projects: add StockFlow, rename Catalog Engine to Sho…; Add ScraperPro + LeetCode cards to featured projects (+1 more) |
+| Sat 20 Jun | 5 | **project-management-tool**: perf: split frontend bundles and harden notifications<br>**gauranshahuja**: Add profile README<br>**jarvis**: Initial commit: JARVIS offline voice assistant (English + Hindi); Polish README: professional hero, feature highlights, badges & archit… |
 | Fri 19 Jun | 27 | **project-management-tool**: feat: inventory orders + transfers, HR frontend, realtime client; feat: personal notifications with realtime delivery; feat: add notifications and inventory frontend (+2 more) |
 | Thu 18 Jun | 9 | **project-management-tool**: feat: inventory module phase 1 (warehouses, products, batch stock, FEFO); feat: frontend polish across pages |
 | Wed 17 Jun | 24 | **project-management-tool**: feat: realtime layer (Socket.io presence + live activity events); feat: team chat backend (encrypted messages + realtime); chore: ignore temp _order-hub-import folder |

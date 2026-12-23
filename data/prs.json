@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "repo": "mediawiki/core",
+      "number": 1392674,
+      "title": "Skin: Only link to Special:Mute when it can be used (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1392674",
+      "date": "2026-12-22",
+      "state": "merged"
+    },
+    {
       "repo": "internetarchive/openlibrary",
       "number": 14367,
       "title": "Summarize failed Goodreads imports and let patrons download them as CSV",

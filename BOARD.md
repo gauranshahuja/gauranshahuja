@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 20 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 21 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <!-- board:summary:start -->
-**20 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
+**21 contributions merged upstream** in Google's Firebase CLI, AWS CDK, Internet Archive's Open Library, Sugar Labs' Music Blocks, Kubeflow Notebooks, Eclipse SW360, Wikimedia's MediaWiki, MediaWiki CheckUser, MediaWiki Vector skin and Mozilla's addons.mozilla.org.
 <!-- board:summary:end -->
 
 Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Google Cloud Run and Firebase. MCA (AI & ML), Manipal University Jaipur, expected 2027. Based in Haridwar, India.
@@ -25,10 +25,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 20 contributions merged into upstream projects, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 21 contributions merged into upstream projects, 7 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 20 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 21 merged contributions</b>, with links · 7 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -48,6 +48,11 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 - [#11407](https://github.com/firebase/firebase-tools/pull/11407) fix(emulator): show the listen address next to the Emulator UI and Hub links · <sub>3 Nov 2026</sub>
 - [#11042](https://github.com/firebase/firebase-tools/pull/11042) fix(emulator): warn instead of crashing when the Firestore rules watcher fails · <sub>28 Oct 2026</sub>
 
+**MediaWiki core · Wikimedia** — 2 merged
+
+- [#1392674](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1392674) Skin: Only link to Special:Mute when it can be used (Gerrit) · <sub>22 Dec 2026</sub>
+- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
+
 **Music Blocks v4 · Sugar Labs** — 2 merged
 
 - [#906](https://github.com/sugarlabs/musicblocks-v4/pull/906) #811 | feat(masonry): measure a tower's laid-out extent · <sub>29 Sep 2026</sub>
@@ -56,10 +61,6 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 **CheckUser · Wikimedia** — 1 merged
 
 - [#1385733](https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1385733) GlobalContributions: Link revealed IPs to the wiki of the edit (Gerrit) · <sub>16 Dec 2026</sub>
-
-**MediaWiki core · Wikimedia** — 1 merged
-
-- [#1385728](https://gerrit.wikimedia.org/r/c/mediawiki/core/+/1385728) ListUsers/ActiveUsers: Show "(partially blocked)" for partial blocks (Gerrit) · <sub>16 Dec 2026</sub>
 
 **addons-frontend · Mozilla** — 1 merged
 
