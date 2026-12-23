@@ -119,6 +119,13 @@
   },
   "external": [
     {
+      "repo": "mediawiki/checkuser",
+      "number": 1392672,
+      "title": "CheckUserLog: Limit the \"checks by\" link to the days around the check (Gerrit)",
+      "url": "https://gerrit.wikimedia.org/r/c/mediawiki/extensions/CheckUser/+/1392672",
+      "date": "2026-12-23"
+    },
+    {
       "repo": "mediawiki/core",
       "number": 1392674,
       "title": "Skin: Only link to Special:Mute when it can be used (Gerrit)",
