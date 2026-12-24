@@ -185,7 +185,7 @@ Sharpening problem-solving daily — my solutions in C / C++ / Python, organized
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14367](https://github.com/internetarchive/openlibrary/pull/14367) in [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary)
+1. 💪 Opened PR [#6328](https://github.com/mozilla/addons-linter/pull/6328) in [mozilla/addons-linter](https://github.com/mozilla/addons-linter)
 <!--END_SECTION:activity-->
 
 ---
