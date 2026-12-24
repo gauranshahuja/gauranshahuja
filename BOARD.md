@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 22 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 22 contributions merged upstream across 8 open-source organisations, 8 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -25,10 +25,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 22 contributions merged into upstream projects, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 22 contributions merged into upstream projects, 8 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 22 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 22 merged contributions</b>, with links · 8 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -85,6 +85,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6328](https://github.com/mozilla/addons-linter/pull/6328) feat: Do not report Function constructor calls that only return this
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet

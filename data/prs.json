@@ -9,6 +9,14 @@
       "state": "merged"
     },
     {
+      "repo": "mozilla/addons-linter",
+      "number": 6328,
+      "title": "feat: Do not report Function constructor calls that only return this",
+      "url": "https://github.com/mozilla/addons-linter/pull/6328",
+      "state": "open",
+      "date": "2026-12-23"
+    },
+    {
       "repo": "mediawiki/core",
       "number": 1392674,
       "title": "Skin: Only link to Special:Mute when it can be used (Gerrit)",

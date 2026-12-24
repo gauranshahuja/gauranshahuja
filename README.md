@@ -5,7 +5,7 @@
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 22 contributions merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="GAURANSH AHUJA — SOFTWARE DEVELOPER. 22 contributions merged upstream across 8 open-source organisations, 8 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -27,10 +27,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Arrivals: code merged upstream
 
 <!-- board:arrivals:start -->
-<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 22 contributions merged into upstream projects, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/arrivals.svg" width="100%" alt="Arrivals board: 22 contributions merged into upstream projects, 8 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 22 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 22 merged contributions</b>, with links · 8 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -87,6 +87,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6328](https://github.com/mozilla/addons-linter/pull/6328) feat: Do not report Function constructor calls that only return this
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
@@ -324,7 +325,7 @@ Sharpening problem-solving daily — my solutions in C / C++ / Python, organized
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#14367](https://github.com/internetarchive/openlibrary/pull/14367) in [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary)
+1. 💪 Opened PR [#6328](https://github.com/mozilla/addons-linter/pull/6328) in [mozilla/addons-linter](https://github.com/mozilla/addons-linter)
 <!--END_SECTION:activity-->
 
 ---
@@ -352,7 +353,7 @@ I’m open to **full-stack / software engineering opportunities**. Building thin
 <br>
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 22 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 22 pull requests merged upstream across 8 open-source organisations, 7 in review."></p>
+<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 22 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 22 pull requests merged upstream across 8 open-source organisations, 8 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -374,10 +375,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Merged upstream
 
 <!-- board:log:start -->
-<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 22 pull requests merged into upstream repositories, 7 in review. The full list is below."></p>
+<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 22 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 22 merged contributions</b>, with links · 7 more in review</summary>
+<summary><b>All 22 merged contributions</b>, with links · 8 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -434,6 +435,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6328](https://github.com/mozilla/addons-linter/pull/6328) feat: Do not report Function constructor calls that only return this
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
 - [aws/aws-cdk #39752](https://github.com/aws/aws-cdk/pull/39752) feat(ec2): support IPv6 IPAM allocation for Subnet
@@ -455,18 +457,18 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,325 contributions in the last 12 months: 291 active days, longest streak 220 days (15 MAY to 20 DEC), busiest day 37 on 23 JUN 2026, 27 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,326 contributions in the last 12 months: 291 active days, longest streak 220 days (15 MAY to 20 DEC), busiest day 37 on 23 JUN 2026, 28 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 21 active days · 45 contributions</summary>
+<summary>December 2026 · 21 active days · 46 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
-| Wed 23 Dec | 4 | **gauranshahuja**: feat: add merged MediaWiki core change 1392674; feat: add merged CheckUser change 1392672<br>**gauranshahuja.github.io**: Resume site: 21 merged contributions (MediaWiki core 1392674); Resume site: 22 merged contributions (CheckUser 1392672) |
+| Wed 23 Dec | 5 | **gauranshahuja**: feat: add merged MediaWiki core change 1392674; feat: add merged CheckUser change 1392672<br>**gauranshahuja.github.io**: Resume site: 21 merged contributions (MediaWiki core 1392674); Resume site: 22 merged contributions (CheckUser 1392672)<br>opened PR mozilla/addons-linter#6328: feat: Do not report Function constructor calls that only return this |
 | Sun 20 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 172: Falling Squares (LeetCode 699) |
 | Sat 19 Dec | 9 | **leetcode-s_solutions**: personal-practice: day 171: Stone Game III (LeetCode 1406) |
 | Fri 18 Dec | 3 | **leetcode-s_solutions**: personal-practice: day 170: Freedom Trail (LeetCode 514)<br>**gauranshahuja**: feat: count merged Wikimedia Gerrit changes and link the new portfoli…; feat: add a Resume button that opens the PDF on the portfolio site; fix: Portfolio button goes to the portfolio, Live Resume button to th…<br>**gauranshahuja.github.io**: Resume site: 20 merged contributions (Open Library #14367); Resume PDF: portfolio link now points to this site; Resume PDF: add a link to the hosted latest resume (+1 more) |
