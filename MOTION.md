@@ -3,7 +3,7 @@
 <!-- board:switch:end -->
 
 <!-- board:hero:start -->
-<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 22 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 22 pull requests merged upstream across 8 open-source organisations, 8 in review."></p>
+<p align="center"><img src="assets/m-hero.svg" width="100%" alt="GAURANSH AHUJA. I BUILD SOFTWARE THAT SHIPS. 22 PRS MERGED UPSTREAM. OPEN TO SOFTWARE ROLES. 22 pull requests merged upstream across 8 open-source organisations, 9 in review."></p>
 <!-- board:hero:end -->
 
 <p align="center">
@@ -25,10 +25,10 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 ## Merged upstream
 
 <!-- board:log:start -->
-<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 22 pull requests merged into upstream repositories, 8 in review. The full list is below."></p>
+<p align="center"><img src="assets/m-log.svg" width="100%" alt="Merge log: 22 pull requests merged into upstream repositories, 9 in review. The full list is below."></p>
 
 <details>
-<summary><b>All 22 merged contributions</b>, with links · 8 more in review</summary>
+<summary><b>All 22 merged contributions</b>, with links · 9 more in review</summary>
 <br>
 
 **Open Library · Internet Archive** — 8 merged
@@ -85,6 +85,7 @@ Software Developer at Nova Web Innovations, shipping full-stack JavaScript on Go
 
 **In review**
 
+- [mozilla/addons-linter #6338](https://github.com/mozilla/addons-linter/pull/6338) feat: Flag files in .git directories
 - [mozilla/addons-linter #6328](https://github.com/mozilla/addons-linter/pull/6328) feat: Do not report Function constructor calls that only return this
 - [mozilla/addons-linter #6305](https://github.com/mozilla/addons-linter/pull/6305) feat: Warn when a locale's placeholder content differs from the default locale
 - [internetarchive/openlibrary #14602](https://github.com/internetarchive/openlibrary/pull/14602) Enable ruff DTZ002, DTZ006 and DTZ011 (second wave for #13412) · <sub>approved</sub>
@@ -107,18 +108,18 @@ Selected work:
 ## Contributions
 
 <!-- board:contrib:start -->
-<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,327 contributions in the last 12 months: 292 active days, longest streak 220 days (15 MAY to 20 DEC), busiest day 37 on 23 JUN 2026, 28 pull requests opened."></p>
+<p align="center"><img src="assets/m-contrib.svg" width="100%" alt="1,337 contributions in the last 12 months: 292 active days, longest streak 220 days (15 MAY to 20 DEC), busiest day 37 on 23 JUN 2026, 29 pull requests opened."></p>
 
 <details>
 <summary><b>Day by day</b>: what each square on the chart was</summary>
 <br>
 
 <details open>
-<summary>December 2026 · 22 active days · 47 contributions</summary>
+<summary>December 2026 · 22 active days · 57 contributions</summary>
 
 | Day | Count | What |
 |---|--:|---|
-| Sun 27 Dec | 1 | no public details |
+| Sun 27 Dec | 11 | **jarvis**: Fix security review findings and give the hologram a filmed look; Let JARVIS live on the desktop, and close further security gaps; Control an Android phone, ask for permissions at first start, film-li… (+6 more)<br>opened PR mozilla/addons-linter#6338: feat: Flag files in .git directories |
 | Wed 23 Dec | 5 | **gauranshahuja**: feat: add merged MediaWiki core change 1392674; feat: add merged CheckUser change 1392672<br>**gauranshahuja.github.io**: Resume site: 21 merged contributions (MediaWiki core 1392674); Resume site: 22 merged contributions (CheckUser 1392672)<br>opened PR mozilla/addons-linter#6328: feat: Do not report Function constructor calls that only return this |
 | Sun 20 Dec | 2 | **leetcode-s_solutions**: personal-practice: day 172: Falling Squares (LeetCode 699) |
 | Sat 19 Dec | 9 | **leetcode-s_solutions**: personal-practice: day 171: Stone Game III (LeetCode 1406) |

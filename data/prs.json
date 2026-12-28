@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "repo": "mozilla/addons-linter",
+      "number": 6338,
+      "title": "feat: Flag files in .git directories",
+      "url": "https://github.com/mozilla/addons-linter/pull/6338",
+      "state": "open",
+      "date": "2026-12-27"
+    },
+    {
       "repo": "mediawiki/checkuser",
       "number": 1392672,
       "title": "CheckUserLog: Limit the \"checks by\" link to the days around the check (Gerrit)",
