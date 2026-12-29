@@ -326,7 +326,7 @@ Sharpening problem-solving daily — my solutions in C / C++ / Python, organized
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6338](https://github.com/mozilla/addons-linter/pull/6338) in [mozilla/addons-linter](https://github.com/mozilla/addons-linter)
+1. 🚀 Published release [JARVIS for Android 1.4](https://github.com/gauranshahuja/jarvis/releases/tag/phone-v1.4) in [gauranshahuja/jarvis](https://github.com/gauranshahuja/jarvis)
 <!--END_SECTION:activity-->
 
 ---
